@@ -61,9 +61,9 @@ export const COACHING_QUEUE_SUMMARY = [
 ]
 
 export const FLAGGED_CALLS = [
-  { callId: 'DD-MX-CF0001', agent: 'Pieter Botha', date: '2026-05-06', category: 'Account Changes', flagReason: 'Critical failure · Dismissive conduct · Abrupt disconnection', flagClass: 'flag-badge-critical', qaScore: '0', qaClass: 'val-red' },
-  { callId: 'DD-MX-CF0002', agent: 'Zanele Ndlovu', date: '2026-05-06', category: 'Account Security', flagReason: 'Critical failure · PII breach · Full credentials read back', flagClass: 'flag-badge-critical', qaScore: '0', qaClass: 'val-red' },
-  { callId: 'DD-MX-CF0003', agent: 'Lerato Nkosi', date: '2026-05-13', category: 'Store Management', flagReason: 'Critical failure · Permanent deactivation without warning', flagClass: 'flag-badge-critical', qaScore: '0', qaClass: 'val-red' },
-  { callId: 'DD-MX-CF0004', agent: 'Sipho Khumalo', date: '2026-05-13', category: 'Legal and Compliance', flagReason: 'Critical failure · Incorrect legal guidance provided', flagClass: 'flag-badge-critical', qaScore: '0', qaClass: 'val-red' },
-  { callId: 'DD-MX-000247', agent: 'Busisiwe Maseko', date: '2026-05-07', category: 'Payment Issue', flagReason: 'Process adherence gap · Verification step skipped', flagClass: 'flag-badge-gap', qaScore: '62', qaClass: 'val-amber' },
+  { callId: 'SS-MX-CF0001', agent: 'Pieter Botha', date: '2026-05-06', category: 'Account Changes', flagReason: 'Critical failure · Dismissive conduct · Abrupt disconnection', flagClass: 'flag-badge-critical', qaScore: '0', qaClass: 'val-red' },
+  { callId: 'SS-MX-CF0002', agent: 'Zanele Ndlovu', date: '2026-05-06', category: 'Account Security', flagReason: 'Critical failure · PII breach · Full credentials read back', flagClass: 'flag-badge-critical', qaScore: '0', qaClass: 'val-red' },
+  { callId: 'SS-MX-CF0003', agent: 'Lerato Nkosi', date: '2026-05-13', category: 'Store Management', flagReason: 'Critical failure · Permanent deactivation without warning', flagClass: 'flag-badge-critical', qaScore: '0', qaClass: 'val-red' },
+  { callId: 'SS-MX-CF0004', agent: 'Sipho Khumalo', date: '2026-05-13', category: 'Legal and Compliance', flagReason: 'Critical failure · Incorrect legal guidance provided', flagClass: 'flag-badge-critical', qaScore: '0', qaClass: 'val-red' },
+  { callId: 'SS-MX-000247', agent: 'Busisiwe Maseko', date: '2026-05-07', category: 'Payment Issue', flagReason: 'Process adherence gap · Verification step skipped', flagClass: 'flag-badge-gap', qaScore: '62', qaClass: 'val-amber' },
 ]

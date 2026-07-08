@@ -97,7 +97,7 @@ export default function MerchantLtvSection({ ltv, onOpenSettings }) {
 
         <p className="section-sublabel ltv-section-sublabel">
 
-          Based on DoorDash public market data and quality cluster outputs · Adjust assumptions using view / edit assumptions
+          Based on Swiftserve public market data and quality cluster outputs · Adjust assumptions using view / edit assumptions
 
         </p>
 

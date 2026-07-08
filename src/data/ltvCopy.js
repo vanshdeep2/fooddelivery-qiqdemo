@@ -1,5 +1,5 @@
 export const LTV_DEFAULT_ASSUMPTION_TEXT =
-  'DoorDash average merchant LTV calculated from Q2 2025 public filings ($97B annualised GOV, ~700,000 merchants, 15% commission rate, 3-year average merchant lifetime based on 85%+ quarterly retention). Churn risk rates - critical failure 15%, repeat contact 10%, unresolved contact 8% - are industry standard BPO estimates. Unique merchants affected by critical failures estimated conservatively at 40 (from quality cluster analysis). All figures are estimates.'
+  'Swiftserve average merchant LTV calculated from Q2 2025 public filings ($97B annualised GOV, ~700,000 merchants, 15% commission rate, 3-year average merchant lifetime based on 85%+ quarterly retention). Churn risk rates - critical failure 15%, repeat contact 10%, unresolved contact 8% - are industry standard BPO estimates. Unique merchants affected by critical failures estimated conservatively at 40 (from quality cluster analysis). All figures are estimates.'
 
 export const RISK_LINES = [
   {
@@ -7,7 +7,7 @@ export const RISK_LINES = [
     title: 'Critical Failures',
     label: '40 merchants affected · 15% churn risk per incident',
     description:
-      'Agent misconduct, PII breaches, and wrongful deactivation create significant churn risk. Each critical failure exposes DoorDash to potential merchant loss.',
+      'Agent misconduct, PII breaches, and wrongful deactivation create significant churn risk. Each critical failure exposes Swiftserve to potential merchant loss.',
     legendLabel: 'Critical failures',
     dotColor: '#c0392b',
   },

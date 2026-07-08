@@ -49,7 +49,7 @@ export const WEEK_BOUNDARIES = [
   { start: '2026-05-24', end: '2026-05-30' },
 ]
 
-export const CF_QUICK_LINKS = FLAGGED_CALLS.filter((c) => c.callId.startsWith('DD-MX-CF')).map((c) => ({
+export const CF_QUICK_LINKS = FLAGGED_CALLS.filter((c) => c.callId.startsWith('SS-MX-CF')).map((c) => ({
   callId: c.callId,
   agent: c.agent,
   label: c.callId,

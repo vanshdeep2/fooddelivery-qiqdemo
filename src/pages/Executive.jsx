@@ -275,7 +275,7 @@ function DetailDrawer({ drawer, onClose, financials, targetAht }) {
 }
 
 const LTV_FIELDS = [
-  { id: 'govBillions', label: 'DoorDash annual Marketplace GOV ($B)', step: 1 },
+  { id: 'govBillions', label: 'Swiftserve annual Marketplace GOV ($B)', step: 1 },
   { id: 'merchantCount', label: 'Total merchant count', step: 1 },
   { id: 'commissionRate', label: 'Average commission rate (%)', step: 0.1 },
   { id: 'lifetimeYears', label: 'Average merchant lifetime (years)', step: 0.5 },
@@ -387,7 +387,7 @@ export default function Executive() {
 
       <div className="page">
         <div className="briefing-kicker">QiQ Client Intelligence</div>
-        <h1 className="briefing-title">DoorDash Intelligence Briefing</h1>
+        <h1 className="briefing-title">Swiftserve Intelligence Briefing</h1>
         <div className="briefing-subtitle">
           A weekly view of merchant support contact patterns, financial exposure, revenue opportunity, and the actions that need leadership attention.
         </div>

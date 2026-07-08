@@ -12,12 +12,12 @@ const MENU_ITEMS = [
 
 const EXTERNAL_LINKS = [
   {
-    href: 'https://qiq-ops-dasher-dev.azurewebsites.net/',
+    href: 'https://qiq-ops-sales-demo.azurewebsites.net/login',
     title: 'Operations ↗',
     sub: 'Open the live operations intelligence dashboard.',
   },
   {
-    href: 'https://qiq-cqa-dasher-dev.azurewebsites.net/',
+    href: 'https://qiq-cqa-sales-demo.azurewebsites.net/',
     title: 'Quality ↗',
     sub: 'Open the live call quality analysis dashboard.',
   },
@@ -89,8 +89,8 @@ export default function Nav({ currentPage, liveLabel, callsPill, pageTitle, navE
         <div className="nav-divider" />
         <img alt="Quantanite iQ" src="/qiq-logo.jpg" className="qiq-logo-img" />
         <div className="nav-divider" />
-        <div className="dd-brand" aria-label="DoorDash">
-          <img className="dd-logo" alt="DoorDash" src="/DoorDash-logo.webp" />
+        <div className="dd-brand" aria-label="Swiftserve">
+          <img className="dd-logo" alt="Swiftserve" src="/Swiftserve-logo.webp" />
         </div>
       </div>
       {pageTitle ? <div className="nav-center">{pageTitle}</div> : <div />}

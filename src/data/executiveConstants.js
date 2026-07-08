@@ -34,7 +34,7 @@ export const TREND = {
 
 export const DRIVER_ROWS = [
   { name: 'SMS 2FA Verification Failure', volume: 46, share: 10.2, fcr: 100, aht: 467, esc: 0 },
-  { name: 'Store Not Appearing on DoorDash', volume: 44, share: 9.8, fcr: 93.2, aht: 464, esc: 6.8 },
+  { name: 'Store Not Appearing on Swiftserve', volume: 44, share: 9.8, fcr: 93.2, aht: 464, esc: 6.8 },
   { name: 'Not Receiving Orders', volume: 43, share: 9.6, fcr: 86, aht: 470, esc: 14 },
   { name: 'Account Lockout', volume: 40, share: 8.9, fcr: 100, aht: 460, esc: 0 },
   { name: 'Missing Payout', volume: 39, share: 8.7, fcr: 92.3, aht: 485, esc: 7.7 },

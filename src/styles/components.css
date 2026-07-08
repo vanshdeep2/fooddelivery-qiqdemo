@@ -16,7 +16,7 @@ nav {
 .nav-divider { width: 1px; height: 22px; background: var(--border); flex-shrink: 0; }
 .qiq-logo-img { height: 22px; width: auto; display: block; filter: none; }
 .dd-brand { display: flex; align-items: center; line-height: 0; }
-.dd-logo { height: 56px; width: auto; display: block; max-width: 320px; object-fit: contain; }
+.dd-logo { height: 48px; width: auto; display: block; max-width: 280px; object-fit: contain; margin-top: 14px; }
 .nav-right { display: flex; align-items: center; gap: 10px; }
 .nav-live { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; color: var(--muted); }
 .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); animation: pulseLive 2s ease infinite; flex-shrink: 0; }

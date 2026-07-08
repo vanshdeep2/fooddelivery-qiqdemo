@@ -78,7 +78,7 @@ export const AGENTS = {
         evidence: '"I need to let you know this action is permanent and cannot be undone." - correct deactivation warning, but verification had not been completed before this step.',
         lms: 'Merchant Identity Verification - Mandatory Steps' },
       { topic: 'Deactivation Workflow Completion', type: 'development',
-        content: 'The permanent deactivation process is one of the most important workflows we handle - a merchant\'s business presence on DoorDash is on the line. You have shown you understand the consequences and communicate them clearly to merchants. What we need to strengthen is making sure every step of the workflow is completed in order - particularly the irreversibility warning and the intent confirmation before proceeding. Let us go through this together on Wednesday and make sure you feel fully confident with it.',
+        content: 'The permanent deactivation process is one of the most important workflows we handle - a merchant\'s business presence on Swiftserve is on the line. You have shown you understand the consequences and communicate them clearly to merchants. What we need to strengthen is making sure every step of the workflow is completed in order - particularly the irreversibility warning and the intent confirmation before proceeding. Let us go through this together on Wednesday and make sure you feel fully confident with it.',
         evidence: 'Critical failure week 2: merchant was permanently deactivated and told they could restart - this was incorrect. The workflow must be followed in full.',
         lms: 'Permanent Deactivation - Complete Workflow Guide' }
     ],
